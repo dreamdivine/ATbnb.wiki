@@ -34,8 +34,20 @@
 | `updated_at`    | datetime      | not null    |   |   |
 | `owner_id`      | integer       | not null    |   |   |
 
++ belongs_to host (user)
 
+# Booking/Reservation
 
+| **column name**   | **data type** | **details** |   |   |
+|-------------------|---------------|-------------|---|---|
+| `id`              | integer       | not null    |   |   |
+| `check_in_date`   | datetime      | not null    |   |   |
+| `check_out_date`  | datetime      | not null    |   |   |
+| `guest_id`        | integer       | not null    |   |   |
+| `number_of_guest` | integer       | not null    |   |   |
+| `listing_id`      | integer       | not null    |   |   |
+| `updated_at`      | datetime      | not null    |   |   |
+| `created_at`      | datetie       | not null    |   |   |
 
 
 
