@@ -1,3 +1,5 @@
+##User/Sign-up/Log-in/Log-out
+
 | **column name**   | **data type** | **details**                 |   |   |
 |-------------------|---------------|-----------------------------|---|---|
 | `id`              | integer       | null false, indexed, unique |   |   |
@@ -17,7 +19,7 @@
 + index on session_token, unique: true
 + has_many listings, bookings and reviews
 
-Listing 
+##Listing 
 
 | **column name** | **data type** | **details** |   |   |
 |-----------------|---------------|-------------|---|---|
