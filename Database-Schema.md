@@ -12,6 +12,14 @@
 | `update_at`       | datetime      | null false                  |   |   |
 
 
++ index on username, unique: true
++ index on email, unique: true
++ index on session_token, unique: true
++ has_many listings, bookings and reviews
+
+
+
+
 
 
 
