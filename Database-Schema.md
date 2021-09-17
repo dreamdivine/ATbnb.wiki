@@ -17,7 +17,7 @@
 + index on session_token, unique: true
 + has_many listings, bookings and reviews
 
-*Listing 
+Listing 
 
 | **column name** | **data type** | **details** |   |   |
 |-----------------|---------------|-------------|---|---|
