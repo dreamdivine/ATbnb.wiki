@@ -5,5 +5,13 @@
 | `email`           | string        | null false, indexed, unique |   |   |
 | `password_digest` | string        | null false                  |   |   |
 | `session_token`   | string        | null false, indexed, unique |   |   |
+| `first_name`      | string        | null false                  |   |   |
+| `last_name`       | string        | null false                  |   |   |
+| `date_of_birth`   | date          | null false                  |   |   |
+| `created_at`      | datetime      | null false                  |   |   |
+| `update_at`       | datetime      | null false                  |   |   |
+
+
+
 
 
