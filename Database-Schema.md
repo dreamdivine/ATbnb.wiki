@@ -50,6 +50,17 @@
 | `created_at`      | datetie       | not null    |   |   |
 
 
+# Review
+
+| **column name** | **data type** | **details** |   |   |
+|-----------------|---------------|-------------|---|---|
+| `id`            | integer       | not null    |   |   |
+| `listing_id`    | integer       | not null    |   |   |
+| `rating`        | integer       | not null    |   |   |
+| `user_id`       | integer       | not null    |   |   |
+| `updated_at`    | datetime      | not null    |   |   |
+| `created_at`    | datetime      | not null    |   |   |
+| `body`          | text          | not null    |   |   |
 
 
 
