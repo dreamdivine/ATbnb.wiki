@@ -51,15 +51,15 @@
 
 # Review
 
-| **column name** | **data type** | **details** |   |   |
-|-----------------|---------------|-------------|---|---|
-| `id`            | integer       | not null    |   |   |
-| `listing_id`    | integer       | not null    |   |   |
-| `rating`        | integer       | not null    |   |   |
-| `user_id`       | integer       | not null    |   |   |
-| `updated_at`    | datetime      | not null    |   |   |
-| `created_at`    | datetime      | not null    |   |   |
-| `body`          | text          | not null    |   |   |
+| **column name** | **data type** | **details**                            |   |   |
+|-----------------|---------------|----------------------------------------|---|---|
+| `id`            | integer       | not null, indexed, unique, primary key |   |   |
+| `user_id`       | integer       | not null, indexed, foreign key         |   |   |
+| `rating`        | integer       | not null                               |   |   |
+| `body`          | text          | not null                               |   |   |
+| `listing_id`    | integer       | not null, indexed, foreign key         |   |   |
+| `updated_at`    | datetime      | not null                               |   |   |
+| `created_at`    | datetime      | not null                               |   |   |
 
 
 
