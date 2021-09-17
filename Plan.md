@@ -1,0 +1,9 @@
+Day 1 - Front page on the left side will have airbnb logo on the left hand side (clickable, takes you to home page) and ATbnb name next to logo.
+
+Day 2 - 6 on the top middle of the page, there will be three tabs: Places to stay, Experiences and Online Experiences. The places to stay will cause the location, checkin and check out and guest to show up on the screen. Experiences with only show location and date on the screen. (Day 2-3) Online experience tab will take you to new page with filters, dates and group size buttons (these buttons will display appropriate information). The other buttons such as Great for groups, Family Friendly, Animals, Art and writing, baking, cooking, dance, drinks and entertainment button will be in the main page. (Day 4) They wont be functional (They will be functional if time allows). There will be images with hover effects below the Best Seller experience and also title and cost below each images. (Day 5-6) There will also be starting in next 6 hours category and New this week category, Make plans this weekend, Great for groups images. The load more button before the images wont be functional. The about, community , host and support, below the page wont be function as well.
+
+Day 7 On home page, when the user click on location, I am flexible menu will drop and the user will only be able to click on I'm flexible button, that will show lists of places the user can click. The first four to eight images will open another page with more pics and detail of the house. Rest of the listing wont be clickable (or I can make each pic open same listing for bottom listing).
+
+Day 8 - If time allow as a bonus, I will have Explore nearby city listing functional. If not, only San Francisco will be functional. The listing below Live anywhere and Discover things to do wont be functional.
+
+Day 9 - on the bottom of the page, I will have about, community, host and support information but they wont be functional.
