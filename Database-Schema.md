@@ -25,11 +25,11 @@
 |-----------------|---------------|----------------------------------------|---|---|
 | `id`            | integer       | not null, indexed, unique, primary key |   |   |
 | `title`         | string        | not null                               |   |   |
-| `price`         | integer       | not null                               |   |   |
+| `price`         | float         | not null                               |   |   |
 | `owner_id`      | integer       | not null, indexed, foreign key         |   |   |
 | `description`   | text          | not null                               |   |   |
-| `bathroom`      | integer       | not null                               |   |   |
-| `bedroom`       | integer       | not null                               |   |   |
+| `bathroom`      | float         | not null                               |   |   |
+| `bedroom`       | float         | not null                               |   |   |
 | `updated_at`    | datetime      | not null                               |   |   |
 | `created_at`    | datetime      | not null                               |   |   |
 
@@ -43,7 +43,7 @@
 | `check_in_date`   | datetime      | not null                               |   |   |
 | `check_out_date`  | datetime      | not null                               |   |   |
 | `guest_id`        | integer       | not null, indexed, foreign key         |   |   |
-| `number_of_guest` | integer       | not null                               |   |   |
+| `number_of_guest` | float         | not null                               |   |   |
 | `listing_id`      | integer       | not null, indexed, foreign key         |   |   |
 | `updated_at`      | datetime      | not null                               |   |   |
 | `created_at`      | datetime      | not null                               |   |   |
