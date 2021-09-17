@@ -17,6 +17,22 @@
 + index on session_token, unique: true
 + has_many listings, bookings and reviews
 
+*Listing 
+
+| **column name** | **data type** | **details** |   |   |
+|-----------------|---------------|-------------|---|---|
+| `id`            | integer       | not null    |   |   |
+| `title`         | string        | not null    |   |   |
+| `price`         | integer       | not null    |   |   |
+| `description`   | text          | not null    |   |   |
+| `bedroom`       | integer       | not null    |   |   |
+| `bathroom`      | integer       | not null    |   |   |
+| `owner_id`      | integer       | not null    |   |   |
+| `created_at`    | datetime      | not null    |   |   |
+| `updated_at`    | datetime      | not null    |   |   |
+
+
+
 
 
 
