@@ -117,8 +117,12 @@
        birthdate: ["Must be over 21 / birthdate must be filled out"]
     }
   }
+     session: {
+       currentUser: 1
+     }
+   }
 
-}
+ }
 
       
          
