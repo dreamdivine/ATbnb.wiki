@@ -29,28 +29,35 @@
            11: {
              id: 11,
              title: "Home A",
-             price: '100',
+             price:  100,
              description: '',
              location: "Alameda, CA, US",
+             bathroom: 2,
+             bedroom: 4,
              owner_id: 20
            } 
            12: {
              id: 12,
              title: "Home B",
-             price: '200',
+             price:  200,
              description: '',
              location: "Oakland, CA, US",
+             bathroom: 2,
+             bedroom: 4,
              owner_id: 21
             }
            13: {
              id: 13,
              title: "Home C",
-             price: '300,
+             price:  300,
              description: '',
              location: "San Francisco, CA, US",
+             bathroom: 2,
+             bedroom: 4,
              owner_id: 22
            }
          }
+      
          
           
 
