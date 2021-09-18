@@ -23,7 +23,7 @@
           last_name: "Tuladhar",
           birthday: 01-13-1989,
          }
-       }
+       },
      
      listings: {
         11: {
@@ -56,7 +56,7 @@
            bedroom: 4,
            owner_id: 22
            }
-         }
+         },
      bookings: {
        01: {
          id: 1,
@@ -85,7 +85,7 @@
          num_guest: 3,
          guest_id: 32
       }
-    }
+    },
      reviews: {
        40: {
          id: 1,
@@ -108,7 +108,7 @@
         listing_id: 3,
         rating: 3 
       }
-    }
+    },
      errors: {
        login: ["Incorrect username/password"],
        signUp: ["Password and username cannot be blank/password must be at least 6 characters long"]
@@ -116,7 +116,7 @@
        reviewRating: ["User must pick a rating"]
        birthdate: ["Must be over 21 / birthdate must be filled out"]
       }
-    }
+    },
      session: {
        currentUser: 1
      }
