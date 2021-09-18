@@ -115,8 +115,8 @@
        reviewForm: ["Review body cannot be blank"]
        reviewRating: ["User must pick a rating"]
        birthdate: ["Must be over 21 / birthdate must be filled out"]
+      }
     }
-  }
      session: {
        currentUser: 1
      }
