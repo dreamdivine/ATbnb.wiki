@@ -1,7 +1,7 @@
 ```js
  {
    entities: {
-      user: {
+     user: {
         1: {
           id: 1,
           email: "Omar@gmail.com",
@@ -25,7 +25,7 @@
           }
         }
      
-        listings: {
+     listings: {
            11: {
              id: 11,
              title: "Home A",
@@ -57,6 +57,35 @@
              owner_id: 22
            }
          }
+     bookings: {
+         1: {
+        id: 1,
+        user_id: 5,
+        check_in: 00-00-0000,
+        check_out: 00-00-0000,
+        listing_id: 1,
+        num_guest: 3
+      }
+
+      2: {
+        id: 2,
+        user_id: 6,
+        check_in: 00-00-0000,
+        check_out: 00-00-0000,
+        listing_id: 1,
+        num_guest: 5
+      }
+
+      3: {
+        id: 3,
+        spot_id: 3,
+        user_id: 7,
+        check_in: 00-00-0000,
+        check_out: 00-00-0000,
+        listing_id: 1,
+        num_guest: 3
+      }
+    }
       
          
           
