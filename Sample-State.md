@@ -8,14 +8,14 @@
           first_name: "Omar",
           last_name: "Soriano",
           birthday: 01-11-1989,
-         }
+         },
         2: {
           id: 2,
            email: "Rashmi@gmail.com",
            first_name: "Rashmi",
            last_name: "Tuladhar",
            birthday: 01-12-1989,
-          }
+          },
         3: {
           id: 3,
           email: "Anusha@gmail.com",
@@ -35,7 +35,7 @@
            bathroom: 2,
            bedroom: 4,
            owner_id: 20
-           } 
+           }, 
         12: {
            id: 12,
            title: "Home B",
@@ -45,7 +45,7 @@
            bathroom: 2,
            bedroom: 4,
            owner_id: 21
-           }
+           },
         13: {
            id: 13,
            title: "Home C",
@@ -66,7 +66,7 @@
          listing_id: 1,
          num_guest: 3,
          guest_id: 30
-         }
+         },
        02: {
          id: 2,
          user_id: 6,
@@ -75,7 +75,7 @@
          listing_id: 1,
          num_guest: 5,
          guest_id: 31
-         }
+         },
        03: {
          id: 3,
          user_id: 7,
@@ -93,14 +93,14 @@
          user_id: 1,
          listing_id: 1,
          rating: 1
-       }
+       },
        41: {
          id: 2,
          body: "",
          user_id: 2,
          listing_id: 2,
          rating: 2,
-      }
+      },
       42: {
         id: 3,
         body: "",
