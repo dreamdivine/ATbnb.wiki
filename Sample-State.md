@@ -109,6 +109,15 @@
         rating: 3 
       }
     }
+     errors: {
+      login: ["Incorrect username/password"],
+      signUp: ["Password and username cannot be blank/password must be at least 6 characters long"]
+      reviewForm: ["Review body cannot be blank"]
+      reviewRating: ["User must pick a rating"]
+      Birthday: ["Must be over 21 / birthdate must be filled out"]
+    }
+  }
+
 }
 
       
