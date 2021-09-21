@@ -9,11 +9,12 @@
 + `/users/:userId`
   + `ProfileComponent`
 + `/listings`
-  + `listingIndex`
+  + `ListingIndex`
+    + `ListIndexItem`
 + `/listings/new`
-  + `createListing`
+  + `ListingForm`
 + `/listings/listingId`
-  + `showPage`
+  + `ListingShow`
 + `/listings/listingId/edit`
-  + `editListing`
+  + `ListingEdit`
 
