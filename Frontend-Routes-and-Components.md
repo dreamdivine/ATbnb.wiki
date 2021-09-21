@@ -4,8 +4,6 @@
   + `Splash`
 + `/login`
   + `SessionForm`
-+ `/logout`
-  + `/listings/listingId`
 + `/signup`
   + `SessionForm`
 + `/users/:userId`
