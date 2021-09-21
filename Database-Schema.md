@@ -14,10 +14,10 @@
 | `update_at`       | datetime      | null false                  |   |   |
 
 
-+ index on username, unique: true
-+ index on email, unique: true
-+ index on session_token, unique: true
-+ has_many listings, bookings and reviews
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
++ has_many `listings, bookings and reviews`
 
 # Listing 
 
@@ -35,10 +35,11 @@
 | `guest_id`      | integer       | not null, indexed, foreign key         |   |   |
 
 + belongs_to host (user)
-+ index on owner_id
++ index on `owner_id`
++ `owner_id` references `user`
 + has_many guest
 
-# Booking/Reservation
+# Reservation
 
 | **column name**   | **data type** | **details**                            |   |   |
 |-------------------|---------------|----------------------------------------|---|---|
@@ -51,8 +52,10 @@
 | `updated_at`      | datetime      | not null                               |   |   |
 | `created_at`      | datetime      | not null                               |   |   |
 
-+ belongs to guest
-+ has_many guest
++ `guest_id` references `users`
++ index on `guest_id` 
++ index on `listing_id`
++ `listing_id` references `listing`
 
 
 # Review
@@ -67,5 +70,7 @@
 | `updated_at`    | datetime      | not null                               |   |   |
 | `created_at`    | datetime      | not null                               |   |   |
 
-
-
++ `user_id` references `user`
++ `listing_id` references `listing`
++ index on `user_id`
++ index on `listing_id`
