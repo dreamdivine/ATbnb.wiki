@@ -1,4 +1,4 @@
-# `User`
+# `user`
 
 | **column name**   | **data type** | **details**                 |   |   |
 |-------------------|---------------|-----------------------------|---|---|
@@ -19,7 +19,7 @@
 + index on `session_token, unique: true`
 + has_many `listings, bookings and reviews`
 
-# `Listing`
+# `listing`
 
 | **column name** | **data type** | **details**                            |   |   |
 |-----------------|---------------|----------------------------------------|---|---|
@@ -39,7 +39,7 @@
 + `owner_id` references `user`
 + has_many guest
 
-# `Reservation`
+# `reservation`
 
 | **column name**   | **data type** | **details**                            |   |   |
 |-------------------|---------------|----------------------------------------|---|---|
@@ -58,7 +58,7 @@
 + `listing_id` references `listing`
 
 
-# `Review`
+# `review`
 
 | **column name** | **data type** | **details**                            |   |   |
 |-----------------|---------------|----------------------------------------|---|---|
