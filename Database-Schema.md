@@ -32,8 +32,11 @@
 | `bedroom`       | float         | not null                               |   |   |
 | `updated_at`    | datetime      | not null                               |   |   |
 | `created_at`    | datetime      | not null                               |   |   |
+| `guest_id`      | integer       | not null, indexed, foreign key         |   |   |
 
 + belongs_to host (user)
++ index on owner_id
++ has_many guest
 
 # Booking/Reservation
 
@@ -47,6 +50,9 @@
 | `listing_id`      | integer       | not null, indexed, foreign key         |   |   |
 | `updated_at`      | datetime      | not null                               |   |   |
 | `created_at`      | datetime      | not null                               |   |   |
+
++ belongs to guest
++ has_many guest
 
 
 # Review
