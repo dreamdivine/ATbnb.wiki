@@ -18,3 +18,12 @@
 + `/listings/listingId/edit`
   + `ListingEdit`
 
++ `/reviews`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
++ `/reviews/new`
+  + `ReviewForm`
++ `/reviews/reviewId`
+  + `ReviewShow`
++ `/reviews/reviewId/edit`
+  + `ReviewEdit`
