@@ -5,7 +5,7 @@ ATbnb is a clone of the Airbnb where people can search for location they want to
 ### 1. Hosting on Heroku (09/20/2021)
 
 ### 2. Listing (09/25/2021 - 09/27/2021; Three days)
-    `+` The main front page of the app. 
++ The main front page of the app. 
     +  The Explore near by section.
     +  Live Anywhere section.
     +  Photos of the listings.
