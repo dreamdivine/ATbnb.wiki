@@ -44,7 +44,7 @@
            location: "Oakland, CA, US",
            bathroom: 2,
            bedroom: 4,
-           owner_id: 21
+           ownerId: 21
            },
         13: {
            id: 13,
@@ -54,58 +54,58 @@
            location: "San Francisco, CA, US",
            bathroom: 2,
            bedroom: 4,
-           owner_id: 22
+           ownerId: 22
            }
          },
      bookings: {
        01: {
          id: 1,
-         user_id: 5,
-         check_in: 00-00-0000,
-         check_out: 00-00-0000,
-         listing_id: 1,
-         num_guest: 3,
-         guest_id: 30
+         userId: 5,
+         checkIn: 00-00-0000,
+         checkOut: 00-00-0000,
+         listingId: 1,
+         numGuest: 3,
+         guestId: 30
          },
        02: {
          id: 2,
-         user_id: 6,
-         check_in: 10-10-2021,
-         check_out: 12-01-2021,
-         listing_id: 1,
-         num_guest: 5,
-         guest_id: 31
+         userId: 6,
+         checkIn: 10-10-2021,
+         checkOut: 12-01-2021,
+         listingId: 1,
+         numGuest: 5,
+         guestId: 31
          },
        03: {
          id: 3,
-         user_id: 7,
-         check_in: 10-20-2021,
-         check_out: 12-03-2021,
-         listing_id: 1,
-         num_guest: 3,
-         guest_id: 32
+         userId: 7,
+         checkIn: 10-20-2021,
+         checkOut: 12-03-2021,
+         listingId: 1,
+         numGuest: 3,
+         guestId: 32
       }
     },
      reviews: {
        40: {
          id: 1,
          body: "",
-         user_id: 1,
-         listing_id: 1,
+         userId: 1,
+         listingId: 1,
          rating: 1
        },
        41: {
          id: 2,
          body: "",
-         user_id: 2,
-         listing_id: 2,
+         userId: 2,
+         listingId: 2,
          rating: 2,
       },
       42: {
         id: 3,
         body: "",
-        user_id: 3,
-        listing_id: 3,
+        userId: 3,
+        listingId: 3,
         rating: 3 
       }
      }
