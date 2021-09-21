@@ -1,6 +1,6 @@
 ```js
  {
-    entities: {
+   entities: {
       user: {
           1: {
             id: 1,
@@ -110,14 +110,14 @@
         }
       }
     },
-    errors: {
+   errors: {
         logIn: "Incorrect username/password",
         signUp: "Password and username cannot be blank/password must be at least 6 characters long",
         reviewForm: "Review body cannot be blank",
         reviewRating: "User must pick a rating",
         birthDate: "Must be over 21 / birthdate must be filled out"
       },
-    session: {
+   session: {
         currentUser: 1
     }
 
