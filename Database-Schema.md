@@ -1,4 +1,4 @@
-# User/Sign-up/Log-in/Log-out
+# User
 
 | **column name**   | **data type** | **details**                 |   |   |
 |-------------------|---------------|-----------------------------|---|---|
