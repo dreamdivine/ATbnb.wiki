@@ -33,7 +33,8 @@ ATbnb is a clone of the Airbnb where people can search for location they want to
 + The user can view their review. 
 + The logged in or demo User review the place.
 + Delete their own reviews.
-+ The user can update their own review.
++ The user can edit/update their own review.
++ The user can delete their own review. 
     
 ### 7. Production README
     
