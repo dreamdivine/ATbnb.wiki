@@ -5,22 +5,22 @@
         1: {
           id: 1,
           email: "Omar@gmail.com",
-          first_name: "Omar",
-          last_name: "Soriano",
+          firstName: "Omar",
+          lastName: "Soriano",
           birthday: 01-11-1989,
          },
         2: {
           id: 2,
            email: "Rashmi@gmail.com",
-           first_name: "Rashmi",
-           last_name: "Tuladhar",
+           firstName: "Rashmi",
+           lastName: "Tuladhar",
            birthday: 01-12-1989,
           },
         3: {
           id: 3,
           email: "Anusha@gmail.com",
-          first_name: "Anusha",
-          last_name: "Tuladhar",
+          firstName: "Anusha",
+          lastName: "Tuladhar",
           birthday: 01-13-1989,
          }
        },
@@ -34,7 +34,7 @@
            location: "Alameda, CA, US",
            bathroom: 2,
            bedroom: 4,
-           owner_id: 20
+           ownerId: 20
            }, 
         12: {
            id: 12,
