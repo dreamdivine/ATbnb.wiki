@@ -1,1 +1,6 @@
-testing 
+## Frontend Routes
+
++ `/`
++ `Splash`
++ `/login`
++
