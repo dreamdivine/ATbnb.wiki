@@ -1,6 +1,6 @@
 # MVP List
 
-MVP List ATbnb is a clone of the Airbnb where people can search for location they want to stay at depending on the specific date.
+ATbnb is a clone of the Airbnb where people can search for location they want to stay at depending on the specific date.
 
 ### 1. Hosting on Heroku (09/20/2021)
 
