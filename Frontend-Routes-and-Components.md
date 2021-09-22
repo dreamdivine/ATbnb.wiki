@@ -1,5 +1,4 @@
 ## Frontend Routes
-
 + `/`
   + `Splash`
 + `/login`
