@@ -12,9 +12,9 @@
     + `ListIndexItem`
 + `/listings/new`
   + `ListingForm`
-+ `/listings/listingId`
++ `/listings/:listingId`
   + `ListingShow`
-+ `/listings/listingId/edit`
++ `/listings/:listingId/edit`
   + `ListingEdit`
 
 + `/reviews`
@@ -22,7 +22,7 @@
     + `ReviewIndexItem`
 + `/reviews/new`
   + `ReviewForm`
-+ `/reviews/reviewId`
++ `/reviews/:reviewId`
   + `ReviewShow`
-+ `/reviews/reviewId/edit`
++ `/reviews/:reviewId/edit`
   + `ReviewEdit`
