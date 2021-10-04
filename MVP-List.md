@@ -11,9 +11,12 @@ ATbnb is a clone of the Airbnb where people can search for location they want to
 + Photos of the listings.
 + About, Community, Host and Support section
 + Details of each listings
++ Post a listing
++ Edit that listing
++ Remove that listing
++ View listings of other users
++ Reserve a listings of other users
    
- 
-
 ### 3. User authenticity (09/28/2021; One day)
 + Users can sign-up, log-in and log-out.
 + Demo users can sign-in in case the user want to check the functionality without signing in.
